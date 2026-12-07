@@ -1,84 +1,158 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flower Shop</title>
+
+    <title>Happy Paws Dog Shelter</title>
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
-            font-family: Arial, sans-serif;
             margin: 0;
-            background-color: #fff0f5;
-            color: #333;
-            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+            color: #49301f;
         }
 
         header {
-            background-color: #e91e63;
-            color: white;
-            padding: 25px;
+            background-color: #fff;
+            padding: 20px;
+            text-align: center;
         }
 
         header h1 {
             margin: 0;
-            font-size: 35px;
+            font-size: 32px;
+            color: #8b4513;
+        }
+
+        header p {
+            margin: 8px 0 0;
+            color: #777;
         }
 
         nav {
-            background-color: #c2185b;
+            background-color: #8b4513;
             padding: 15px;
+            text-align: center;
         }
 
         nav a {
             color: white;
             text-decoration: none;
-            margin: 15px;
+            margin: 0 15px;
             font-weight: bold;
         }
 
-        .banner {
-            padding: 50px 20px;
-            background-color: #f8bbd0;
+        .hero {
+            background-color: #ffe4c4;
+            padding: 40px 20px;
+            text-align: center;
         }
 
-        .banner h2 {
-            font-size: 32px;
-            color: #880e4f;
+        .hero h2 {
+            font-size: 36px;
+            color: #8b4513;
         }
 
-        .flowers {
-            padding: 30px;
+        .hero p {
+            font-size: 18px;
         }
 
-        .flower-card {
+        .hero img {
+            width: 90%;
+            max-width: 600px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .dogs {
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .dogs h2 {
+            font-size: 30px;
+            color: #8b4513;
+        }
+
+        .dog-card {
             display: inline-block;
-            background-color: white;
-            width: 220px;
+            vertical-align: top;
+            width: 280px;
             margin: 15px;
-            padding: 20px;
+            padding: 15px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px #ddd;
+        }
+
+        .dog-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
             border-radius: 10px;
-            box-shadow: 0 4px 8px #ccc;
         }
 
-        .flower-card .emoji {
-            font-size: 60px;
+        .dog-card h3 {
+            color: #d2691e;
+            font-size: 22px;
         }
 
-        .flower-card h3 {
-            color: #c2185b;
-        }
-
-        .flower-card p {
+        .dog-card p {
             font-size: 16px;
         }
 
-        footer {
-            background-color: #c2185b;
+        .button {
+            display: inline-block;
+            background-color: #e75480;
             color: white;
-            padding: 20px;
-            margin-top: 30px;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #c2185b;
+        }
+
+        .about {
+            background-color: #ffe4c4;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .about h2 {
+            color: #8b4513;
+        }
+
+        footer {
+            background-color: #5d331b;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+
+            .dog-card {
+                width: 90%;
+                max-width: 320px;
+            }
         }
     </style>
 </head>
@@ -86,52 +160,106 @@
 <body>
 
     <header>
-        <h1>🌸 Blossom Flower Shop 🌸</h1>
-        <p>Fresh Flowers for Every Special Moment</p>
+        <h1>🐾 Happy Paws Dog Shelter 🐾</h1>
+        <p>Rescue • Care • Love • Adopt</p>
     </header>
 
     <nav>
         <a href="#">Home</a>
-        <a href="#flowers">Our Flowers</a>
+        <a href="#dogs">Adopt a Dog</a>
+        <a href="#about">About Us</a>
         <a href="#contact">Contact</a>
     </nav>
 
-    <section class="banner">
-        <h2>Welcome to Blossom Flower Shop!</h2>
-        <p>Make every occasion beautiful with our fresh and lovely flowers.</p>
-        <p>Flowers that speak the language of love.</p>
+    <section class="hero">
+        <h2>Give a Dog a Loving Home ❤️</h2>
+
+        <p>
+            Every dog deserves love, care, and a happy family.
+            Come meet your new best friend!
+        </p>
+
+        <img
+            src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=900&q=80"
+            alt="Cute golden dog looking happily at the camera"
+        >
+
+        <p>
+            <a href="#dogs" class="button">Meet Our Dogs</a>
+        </p>
     </section>
 
-    <section class="flowers" id="flowers">
-        <h2>Our Beautiful Flowers</h2>
+    <section class="dogs" id="dogs">
+        <h2>🐶 Meet Our Adorable Dogs 🐶</h2>
 
-        <div class="flower-card">
-            <div class="emoji">🌹</div>
-            <h3>Red Roses</h3>
-            <p>Perfect for love and romance.</p>
-            <p>Price: ₹499</p>
+        <div class="dog-card">
+            <img
+                src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=600&q=80"
+                alt="Buddy the golden retriever"
+            >
+
+            <h3>Buddy</h3>
+            <p>Friendly, playful, and loves everyone!</p>
+            <p><strong>Age:</strong> 2 years</p>
+
+            <a href="#contact" class="button">Adopt Buddy</a>
         </div>
 
-        <div class="flower-card">
-            <div class="emoji">🌻</div>
-            <h3>Sunflowers</h3>
-            <p>Bright flowers to bring happiness.</p>
-            <p>Price: ₹399</p>
+        <div class="dog-card">
+            <img
+                src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=600&q=80"
+                alt="Luna the cute puppy"
+            >
+
+            <h3>Luna</h3>
+            <p>Sweet, gentle, and full of love.</p>
+            <p><strong>Age:</strong> 6 months</p>
+
+            <a href="#contact" class="button">Adopt Luna</a>
         </div>
 
-        <div class="flower-card">
-            <div class="emoji">🌷</div>
-            <h3>Tulips</h3>
-            <p>Elegant flowers for special moments.</p>
-            <p>Price: ₹599</p>
+        <div class="dog-card">
+            <img
+                src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=600&q=80"
+                alt="Rocky the happy dog"
+            >
+
+            <h3>Rocky</h3>
+            <p>Brave, loyal, and ready for a loving home.</p>
+            <p><strong>Age:</strong> 1 year</p>
+
+            <a href="#contact" class="button">Adopt Rocky</a>
         </div>
+
+    </section>
+
+    <section class="about" id="about">
+        <h2>❤️ About Our Shelter</h2>
+
+        <p>
+            Happy Paws Dog Shelter is dedicated to rescuing,
+            caring for, and finding loving homes for abandoned dogs.
+        </p>
+
+        <p>
+            We believe every dog deserves a second chance.
+            Together, we can make a difference!
+        </p>
+
+        <h3>How You Can Help</h3>
+
+        <p>Adopt a dog • Volunteer • Donate • Spread Love</p>
     </section>
 
     <footer id="contact">
-        <h3>Contact Us</h3>
-        <p>Email: blossomflowers@example.com</p>
+        <h3>Contact Happy Paws</h3>
+
+        <p>Email: happypaws@example.com</p>
         <p>Phone: +91 98765 43210</p>
-        <p>© 2026 Blossom Flower Shop</p>
+        <p>Location: Pune, Maharashtra</p>
+
+        <p>© 2026 Happy Paws Dog Shelter</p>
+        <p>Made with ❤️ for our furry friends</p>
     </footer>
 
 </body>
